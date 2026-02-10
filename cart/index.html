@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cards" id="cards">
+      <!-- 🛒 Səbət ikonu -->
+      <div class="cart-icon">🛒</div>
+
+      <!-- ✅ Sağdan açılan panel -->
+      <div class="cart-panel">
+        <h2>Səbət</h2>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+          <button id="clear-cart" onclick="clearAll()">🗑️ Hamısını sil</button>
+        </div>
+      </div>
+      <!-- <div>
+        <img src="${item.image}" alt="" />
+        <div class="cart-item-info">
+          <p>${item.title}</p>
+          <p><b>$${item.price}</b></p>
+          <div class="quantity-controls">
+            <button class="decrease">-</button>
+            <span>${item.quantity}</span>
+            <button class="increase">+</button>
+          </div>
+        </div>
+      </div> -->
+      <!-- ✅ Məhsul kartları -->
+      <div class="cards" id="cards"></div>
+      <!-- <div class="card">
+        <img
+          src=""
+          alt=""
+        />
+        <div class="card-body">
+          <div class="card-title"></div>
+          <div class="card-price"></div>
+          <div class="card-category"></div>
+          <div class="card-description">
+            
+          </div>
+          <div class="card-rating"></div>
+        </div>
+      </div> -->
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
